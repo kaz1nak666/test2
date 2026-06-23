@@ -14,7 +14,7 @@ function openBooking(topic = '') {
 }
 
 document.querySelectorAll('.open-booking').forEach(button => button.addEventListener('click', () => openBooking()));
-document.querySelectorAll('.help-card[data-topic], .brain-point[data-topic]').forEach(card => card.addEventListener('click', () => openBooking(card.dataset.topic)));
+document.querySelectorAll('.help-card[data-topic], .brain-point[data-topic], .mind-state[data-topic]').forEach(card => card.addEventListener('click', () => openBooking(card.dataset.topic)));
 
 document.querySelector('#start-guide').addEventListener('click', () => {
   bookingMain.hidden = true;
@@ -42,6 +42,19 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: .08 });
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const readabilityToggle = document.querySelector('#readability-toggle');
+try {
+  if (localStorage.getItem('large-readable-text') === 'on') document.body.classList.add('large-readable-text');
+} catch (_) {}
+readabilityToggle.setAttribute('aria-pressed', String(document.body.classList.contains('large-readable-text')));
+readabilityToggle.addEventListener('click', () => {
+  const enabled = document.body.classList.toggle('large-readable-text');
+  readabilityToggle.setAttribute('aria-pressed', String(enabled));
+  readabilityToggle.querySelector('span').textContent = enabled ? 'Обычно' : 'Крупнее';
+  try { localStorage.setItem('large-readable-text', enabled ? 'on' : 'off'); } catch (_) {}
+  showToast(enabled ? 'Крупный текст включён' : 'Обычный размер текста');
+});
 
 document.querySelectorAll('.faq-list details').forEach(item => item.addEventListener('toggle', () => {
   if (item.open) document.querySelectorAll('.faq-list details').forEach(other => { if (other !== item) other.open = false; });

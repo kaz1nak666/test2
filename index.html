@@ -18,7 +18,7 @@
     "@context":"https://schema.org",
     "@type":"Physician",
     "name":"Уразбахтин Ринат Меннагарифович",
-    "image":"assets/rinat-urazbakhtin.jpg",
+    "image":"assets/rinat-urazbakhtin-clinic.jpg",
     "medicalSpecialty":["Psychiatric","Pediatric"],
     "address":{"@type":"PostalAddress","streetAddress":"проспект Чулман, 8","addressLocality":"Набережные Челны","addressCountry":"RU"},
     "telephone":"+7-8552-49-13-31",
@@ -33,7 +33,7 @@
       <header class="future-nav reveal">
         <a class="future-brand" href="#top" aria-label="На главную"><span>РУ</span><div><b>Ринат Уразбахтин</b><small>врач-психотерапевт</small></div></a>
         <nav aria-label="Основная навигация"><a href="#help">Помощь</a><a href="#about">О враче</a><a href="#visit">Первый приём</a><a href="#contacts">Контакты</a></nav>
-        <button class="future-nav-cta open-booking"><span class="status-dot"></span> Записаться <i>↗</i></button>
+        <div class="future-nav-actions"><button class="readability-toggle" id="readability-toggle" aria-pressed="false" title="Увеличить текст"><b>Аа</b><span>Крупнее</span></button><button class="future-nav-cta open-booking"><span class="status-dot"></span> Записаться <i>↗</i></button></div>
       </header>
 
       <aside class="future-dock reveal" aria-label="Быстрая навигация">
@@ -59,7 +59,7 @@
 
         <aside class="doctor-console reveal">
           <div class="console-head"><span>Ваш специалист</span><i>•••</i></div>
-          <div class="console-doctor"><img src="assets/rinat-urazbakhtin.jpg" alt="Ринат Меннагарифович Уразбахтин"><div><small>Врач высшей категории</small><b>Ринат<br>Уразбахтин</b><span>Психотерапевт · Психиатр</span></div></div>
+          <div class="console-doctor"><img src="assets/rinat-urazbakhtin-clinic.jpg" alt="Ринат Меннагарифович Уразбахтин"><div><small>Врач высшей категории</small><b>Ринат<br>Уразбахтин</b><span>Психотерапевт · Психиатр</span></div></div>
           <div class="console-rating"><div><small>Оценка</small><b>5,0</b></div><div><small>Отзывы</small><b>67</b></div><div><small>Опыт</small><b>38+</b></div></div>
           <div class="console-next"><span><i></i> Частный приём</span><b>Клиника «Здоровье»</b><small>проспект Чулман, 8</small></div>
           <button class="console-button open-booking">Записаться на консультацию <span>↗</span></button>
@@ -88,6 +88,21 @@
       </div>
     </section>
 
+    <section class="mind-scanner" aria-label="Карта внутреннего состояния">
+      <div class="scanner-nav reveal"><div><span class="scanner-mark">◉</span><p><b>Внутренний навигатор</b><small>Не диагностика · ничего не сохраняется</small></p></div><span class="scanner-status"><i></i> Можно просто посмотреть</span></div>
+      <div class="scanner-stage">
+        <div class="scanner-copy reveal"><span class="scene-label">Интерактивная сцена</span><h2>Иногда сложно<br>понять, <em>что именно<br>болит внутри.</em></h2><p>Состояние редко состоит из одной причины. Мысли, тело, сон и энергия влияют друг на друга.</p></div>
+        <div class="scanner-visual reveal"><img src="assets/inner-state-head.png" alt="Художественная визуализация внутреннего состояния"><span class="scan-ring ring-one"></span><span class="scan-ring ring-two"></span><i class="scan-line"></i></div>
+        <div class="scanner-modules reveal">
+          <button class="mind-state" data-topic="Тревожные мысли и внутреннее напряжение"><span>01</span><div><small>Мысли</small><b>Не получается отключиться</b><p>Прокручивание событий, страхи, ожидание плохого.</p></div><i>↗</i></button>
+          <button class="mind-state" data-topic="Телесные симптомы на фоне стресса"><span>02</span><div><small>Тело</small><b>Организм реагирует на стресс</b><p>Напряжение, сердцебиение или другие ощущения.</p></div><i>↗</i></button>
+          <button class="mind-state" data-topic="Проблемы со сном"><span>03</span><div><small>Сон</small><b>Не удаётся восстановиться</b><p>Трудно уснуть, частые или ранние пробуждения.</p></div><i>↗</i></button>
+          <button class="mind-state" data-topic="Подавленность и потеря энергии"><span>04</span><div><small>Энергия</small><b>Нет сил на привычную жизнь</b><p>Усталость, апатия, потеря интереса.</p></div><i>↗</i></button>
+        </div>
+      </div>
+      <div class="scanner-footer reveal"><p><span>Важно</span>Эта карта помогает описать ощущения, но не определяет диагноз.</p><button class="open-booking">Обсудить состояние с врачом <span>→</span></button></div>
+    </section>
+
     <section class="pause-lab" id="pause">
       <div class="pause-panel reveal"><span class="scene-label">02 / Здесь и сейчас</span><h2>60 секунд<br><em>тишины внутри</em></h2><p>Небольшая дыхательная пауза. Ничего не записывается и никуда не отправляется.</p><button id="breath-start">Начать паузу <span>→</span></button><small>Если станет некомфортно — остановитесь и дышите как обычно.</small></div>
       <div class="breath-space reveal"><div class="breath-orbit"><span class="orbit-line orbit-one"></span><span class="orbit-line orbit-two"></span><div class="breath-circle"><strong id="breath-word">Я здесь</strong><span id="breath-count">60</span></div></div><button class="breath-stop" id="breath-stop" hidden>Остановить</button></div>
@@ -96,13 +111,24 @@
 
     <section class="doctor-story" id="about">
       <div class="story-heading reveal"><span class="scene-label">03 / Врач</span><h2>Опыт, который<br><em>не нужно доказывать словами.</em></h2></div>
-      <div class="story-layout">
-        <div class="story-portrait reveal"><div class="portrait-backdrop">38+</div><img src="assets/rinat-urazbakhtin.jpg" alt="Ринат Меннагарифович Уразбахтин"><div class="portrait-tag"><span></span><p><small>В медицине</small><b>с 1987 года</b></p></div><div class="portrait-medal">✦<span>ПроДокторов<br>2023–2025</span></div></div>
-        <div class="story-console reveal"><div class="story-name"><span>Психотерапевт · Психиатр</span><h3>Ринат Меннагарифович<br>Уразбахтин</h3><p>Врач высшей категории. Работает со взрослыми, детьми и подростками. Соединяет медицинскую точность, клинический опыт и человеческое отношение.</p></div>
-          <div class="story-timeline"><div><span>1987</span><p><b>Диплом с отличием</b>Ижевская государственная медицинская академия</p></div><div><span>1990</span><p><b>Непрерывная практика</b>Госпиталь для ветеранов войн</p></div><div><span>2025</span><p><b>Актуальная квалификация</b>Подтверждение по психиатрии</p></div></div>
-          <div class="story-awards"><div><strong>2023</strong><span>2 место</span></div><div><strong>2024</strong><span>2 место</span></div><div><strong>2025</strong><span>3 место</span></div><a href="https://prodoctorov.ru/naberezhnye-chelny/vrach/112851-urazbahtin/" target="_blank" rel="noopener">Профиль и документы ↗</a></div>
+      <div class="doctor-dossier">
+        <article class="doctor-id reveal">
+          <div class="doctor-photo"><img src="assets/rinat-urazbakhtin-clinic.jpg" alt="Ринат Меннагарифович Уразбахтин в клинике"><span class="verified-photo">✓ Фото клиники</span></div>
+          <div class="doctor-id-copy"><span>Психотерапевт · Психиатр</span><h3>Ринат Меннагарифович<br>Уразбахтин</h3><p>Врач высшей категории. Принимает взрослых, детей и подростков.</p><a href="https://kszdorovie.ru/spetsialisty/psikhoterapevt/urazbakhtin-rinat-minnagarifovich" target="_blank" rel="noopener">Официальная страница клиники <b>↗</b></a></div>
+        </article>
+        <div class="doctor-evidence reveal">
+          <div class="evidence-head"><div><span class="scene-label">Подтверждённые факты</span><h3>Профессиональное<br>досье</h3></div><p>Образование, квалификация и награды подтверждены открытыми медицинскими источниками.</p></div>
+          <div class="evidence-stats"><div><strong>38+</strong><span>лет врачебной практики</span></div><div><strong>5,0</strong><span>оценка пациентов</span></div><div><strong>67</strong><span>проверенных отзывов</span></div></div>
+          <div class="medals-title"><span>Премия ПроДокторов</span><p>Нажмите на медаль, чтобы открыть источник</p></div>
+          <div class="real-medals">
+            <a href="https://prodoctorov.ru/naberezhnye-chelny/vrach/112851-urazbahtin/#medals" target="_blank" rel="noopener" aria-label="Премия ПроДокторов 2023, второе место"><img src="assets/award-2023.svg" alt="Премия ПроДокторов 2023 — 2 место"><span><b>2023</b>2 место</span><i>↗</i></a>
+            <a href="https://prodoctorov.ru/naberezhnye-chelny/vrach/112851-urazbahtin/#medals" target="_blank" rel="noopener" aria-label="Премия ПроДокторов 2024, второе место"><img src="assets/award-2024.svg" alt="Премия ПроДокторов 2024 — 2 место"><span><b>2024</b>2 место</span><i>↗</i></a>
+            <a href="https://prodoctorov.ru/naberezhnye-chelny/vrach/112851-urazbahtin/#medals" target="_blank" rel="noopener" aria-label="Премия ПроДокторов 2025, третье место"><img src="assets/award-2025.svg" alt="Премия ПроДокторов 2025 — 3 место"><span><b>2025</b>3 место</span><i>↗</i></a>
+          </div>
+          <div class="evidence-timeline"><div><span>1987</span><p><b>Лечебное дело</b>Ижевский государственный медицинский институт</p></div><div><span>1990 — сейчас</span><p><b>Непрерывная клиническая практика</b>Психотерапия и психиатрия</p></div><div><span>Высшая</span><p><b>Квалификационная категория</b>По специальности «Психотерапия»</p></div></div>
         </div>
       </div>
+      <div class="practice-offers reveal"><div><span>Формат приёма</span><h3>Очная консультация</h3></div><div><strong>40 минут</strong><p>Индивидуальный приём</p><b>4 500 ₽</b></div><div><strong>60 минут</strong><p>Семейная пара</p><b>5 000 ₽</b></div><a href="https://kszdorovie.ru/spetsialisty/psikhoterapevt/urazbakhtin-rinat-minnagarifovich" target="_blank" rel="noopener">Проверить цены на сайте клиники <span>↗</span></a></div>
     </section>
 
     <section class="visit-interface" id="visit">
@@ -119,7 +145,7 @@
 
     <section class="contact-portal" id="contacts">
       <div class="portal-glow"></div><div class="portal-copy reveal"><span class="scene-label">06 / Запись</span><h2>Первый шаг<br><em>можно сделать сейчас.</em></h2><p>Администратор клиники подскажет актуальное время и стоимость консультации.</p><div class="portal-actions"><a href="tel:+78552491331">Позвонить <span>↗</span></a><button class="open-booking">Все способы записи <span>＋</span></button></div></div>
-      <div class="portal-card reveal"><div class="portal-status"><i></i><span>Частный приём · Набережные Челны</span></div><h3>Клиника<br>«Здоровье»</h3><p>проспект Чулман, 8</p><div class="portal-phones"><a href="tel:+78552491331">+7 (8552) 49-13-31</a><a href="tel:+79600701088">+7 (960) 070-10-88</a><a href="tel:+79372919525">+7 (937) 291-95-25</a></div><a class="portal-map" href="https://yandex.ru/maps/?text=%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0%20%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%A7%D0%B5%D0%BB%D0%BD%D1%8B%20%D0%A7%D1%83%D0%BB%D0%BC%D0%B0%D0%BD%208" target="_blank" rel="noopener">Построить маршрут <span>→</span></a><div class="portal-tools"><a href="assets/rinat-urazbakhtin.vcf" download>＋ Сохранить контакт</a><button id="share-site">↗ Поделиться</button></div></div>
+      <div class="portal-card reveal"><div class="portal-status"><i></i><span>Частный приём · Набережные Челны</span></div><h3>Клиника<br>«Здоровье»</h3><p>проспект Чулман, 8, офис 3</p><div class="portal-phones"><a href="tel:+78552491331">+7 (8552) 49-13-31</a><a href="tel:+79372872300">+7 (937) 287-23-00</a></div><a class="portal-map" href="https://yandex.ru/maps/?text=%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0%20%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%A7%D0%B5%D0%BB%D0%BD%D1%8B%20%D0%A7%D1%83%D0%BB%D0%BC%D0%B0%D0%BD%208" target="_blank" rel="noopener">Построить маршрут <span>→</span></a><div class="portal-tools"><a href="assets/rinat-urazbakhtin.vcf" download>＋ Сохранить контакт</a><button id="share-site">↗ Поделиться</button></div></div>
     </section>
 
     <section class="faq-section future-faq"><div class="faq-title reveal"><span class="scene-label">07 / Коротко о важном</span><h2>Перед приёмом</h2></div><div class="faq-list reveal"><details><summary>Можно прийти без диагноза?<span>+</span></summary><p>Да. Задача первой встречи — разобраться в ситуации. Достаточно рассказать, что изменилось и что сейчас беспокоит.</p></details><details><summary>Врач принимает детей и подростков?<span>+</span></summary><p>Да, в профиле указана специализация детского психотерапевта. Возраст и формат первого визита лучше уточнить при записи.</p></details><details><summary>Есть онлайн-запись?<span>+</span></summary><p>Актуальное время приёма надёжнее уточнить у администратора клиники по телефону.</p></details><details><summary>Что взять с собой?<span>+</span></summary><p>Если есть — результаты обследований, выписки и список лекарств. Специально готовить документы не нужно.</p></details></div></section>
@@ -142,7 +168,7 @@
       <p id="booking-topic">Администратор клиники подскажет ближайшее время и стоимость.</p>
       <div class="booking-options">
         <a href="tel:+78552491331"><span>01</span><div><b>Позвонить в регистратуру</b><small>+7 (8552) 49-13-31</small></div><i>↗</i></a>
-        <a href="tel:+79600701088"><span>02</span><div><b>Позвонить на мобильный</b><small>+7 (960) 070-10-88</small></div><i>↗</i></a>
+        <a href="tel:+79372872300"><span>02</span><div><b>Позвонить на мобильный</b><small>+7 (937) 287-23-00</small></div><i>↗</i></a>
         <a href="https://prodoctorov.ru/naberezhnye-chelny/vrach/112851-urazbahtin/" target="_blank" rel="noopener"><span>03</span><div><b>Открыть ПроДокторов</b><small>Профиль, отзывы и контакты</small></div><i>↗</i></a>
       </div>
       <p class="privacy-note">Сайт не собирает ваши медицинские данные. Запись происходит напрямую через клинику.</p>
